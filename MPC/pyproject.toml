@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "jupyter>=1.1.1",
+    "matplotlib>=3.10.6",
     "notebook>=7.4.7",
     "pulp>=3.3.0",
 ]
